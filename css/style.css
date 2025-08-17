@@ -1,0 +1,469 @@
+/* all common css start here */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Outfit", sans-serif;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul,ol{
+    list-style-type: none;
+}
+
+h1,h2,h3,h4,h5,h6,p{
+    margin: 0;
+    padding: 0;
+    line-height: 0.8;
+}
+
+.container{
+    width: 1170px;
+    margin: 0 auto;
+}
+
+/* all common css end here */
+
+/* header part start */
+
+#headerPart{
+    padding: 10px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+.menuLogo{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+}
+
+.logo{
+    width: 50%
+}
+
+.menu{
+    width: 50%;
+}
+
+.menu ul{
+    display: flex;
+    justify-content: space-between;
+}
+
+.menu ul li a{
+    color: white;
+    font-size: 20px;
+    font-weight: 300;
+    transition: .5s;
+}
+
+.menu ul li a:hover{
+    color: yellow;
+}
+
+/* header part end */
+
+/* banner part start */
+#bannerPart{
+    padding-top: 400px;
+    padding-bottom: 320px;
+    background: url(../images/utp.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.bannerText{
+    width: 50%;
+}
+
+.bannerText h1{
+    font-size: 64px;
+    font-weight: 700;
+    color: white;
+    padding-bottom: 70px;
+    line-height: 70px;
+}
+
+.bannerText a{
+    padding: 20px 50px;
+    background: yellow;
+    color: black;
+    font-weight: 700;
+    font-size: 20px;
+    border: 1px solid yellow;
+    transition: .5s;
+    border-radius: 50px;
+}
+
+.bannerText a:hover{
+    color: yellow;
+    background: black;
+}
+
+/* banner part end */
+
+/* about part start */
+#aboutPart{
+    padding-top: 150px;
+    padding-bottom: 250px;
+    background: black;
+}
+
+.textPart h2{
+    font-size: 48px;
+    font-weight: 600;
+    color: white;
+}
+
+.detailPart{
+    padding-top: 115px;
+}
+
+.frstLine{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.secLine{
+    padding-top: 60px;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.oNe{
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.tWo{
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.sign{
+    width: 15%;
+}
+
+.teXt{
+    width: 85%;
+    text-align: left;
+}
+
+.oNe h5{
+    font-size: 25px;
+    font-weight: 700;
+    color: white;
+    padding-bottom: 15px;
+}
+
+.oNe p{
+    width: 90%;
+    font-size: 20px;
+    font-weight: 300;
+    color: white;
+    padding-bottom: 20px;
+    line-height: 25px;
+}
+
+
+.tWo h5{
+    font-size: 25px;
+    font-weight: 700;
+    color: white;
+    padding-bottom: 15px;
+}
+
+.tWo p{
+    width: 90%;
+    font-size: 20px;
+    font-weight: 300;
+    color: white;
+    padding-bottom: 20px;
+    line-height: 25px;
+}
+/* about part end */
+
+/* membership part start */
+#memberPart{
+    padding-top: 5px;
+    padding-bottom: 220px;
+    background: black;
+}
+
+.membershipText{
+    padding-bottom: 30px;
+}
+
+.membershipText h2{
+    text-align: center;
+    color: white;
+    font-size: 48px;
+    font-weight: 700;
+}
+
+
+
+.packegE{
+    padding-top: 80px;
+    padding-bottom: 20px;
+}
+
+.lOne{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.pkgOne{
+    width: 31%;
+    padding: 0 20px;
+    background: #222222;
+    border: none;
+    border-radius: 10px;
+    transition: .5s;
+}
+
+.pkgOne:hover{
+    box-shadow: 0 0 20px 5px rgba(255, 251, 0, 0.7);
+}
+
+.pkgOne h3{
+    padding-top: 25px;
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.pkgOne h4{
+    font-size: 25px;
+    font-weight: 700;
+    color: white;
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid black;
+}
+
+
+.iCoN{
+    height: 280px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.iCoN i{
+    color: white;
+    padding-right: 30px;
+    padding-bottom: 20px;
+}
+
+.iCoN p{
+    padding-bottom: 20px;
+    color: white;
+    font-size: 15px;
+}
+
+.bybtn{
+    padding-bottom: 30px;
+    text-align: center;
+}
+
+.bybtn a{
+    font-weight: 700;
+    padding: 10px 40px;
+    background: yellow;
+    border: 1px solid yellow;
+    color: black;
+    border-radius: 50px;
+    transition: .5s;
+}
+
+.bybtn a:hover{
+    background: #222222;
+    color: yellow;
+}
+
+.ltWO{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding-top: 40px;
+}
+
+/* membership part end */
+
+/* about part start */
+#aboutPart{
+    padding-top: 50px;
+    padding-bottom: 100px;
+}
+
+.aboutFlex{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.teXTPart{
+    width: 45%;
+}
+
+.teXTPart h2{
+    font-size: 50px;
+    font-weight: 500;
+    color: white;
+    padding-bottom: 50px;
+}
+
+.teXTPart p{
+    font-size: 20px;
+    font-weight: 300;
+    color: white;
+    line-height: 150%;
+}
+/* about part end */
+
+/* trainer part start */
+#trainerPart{
+    padding-top: 150px;
+    padding-bottom: 100px;
+    background: black;
+}
+
+.trainerText{
+    padding-top: 10px;
+    padding-bottom: 80px;
+}
+
+.trainerText h2{
+    text-align: center;
+    font-size: 50px;
+    font-weight: 500;
+    color: white;
+}
+
+.trainerIMG{
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.fFLEXO{
+    display: flex;
+    justify-content: space-between;
+}
+
+.fFLEXTW{
+    display: flex;
+    padding-top: 20px;
+    justify-content: space-between;
+}
+
+.frsTT{
+    padding: 25px 20px;
+    background: #222222;
+    border-radius: 20px;
+    text-align: center;
+    transition: .5s;
+}
+
+.frsTT:hover{
+    box-shadow: 0 0 20px 5px rgba(255, 251, 0, 0.7);
+}
+
+.frsTT h3{
+    padding-top: 30px;
+    color: white;
+    padding-bottom: 30px;
+}
+
+.sIco i{
+    margin-right: 20px;
+    font-size: 20px;
+    color: white;
+}
+
+/* trainer part end */
+
+/* footer part start */
+
+#footerPart{
+    padding-top: 100px;
+    padding-bottom: 100px;
+    background: black;
+}
+
+.footerFlex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logoTextPart p{
+    width: 300px;
+    font-size: 20px;
+    font-weight: 300;
+    color: white;
+    line-height: 150%;
+}
+
+.middlePart h3{
+    padding-top: 25px;
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    padding-bottom: 20px;
+}
+
+.middlePart p{
+    width: 300px;
+    font-size: 20px;
+    font-weight: 300;
+    color: white;
+    line-height: 150%;
+}
+
+.lastPart h3{
+    padding-top: 25px;
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    padding-bottom: 20px;
+}
+
+.lastPart i{
+    color: white;
+    padding-right: 30px;
+}
+
+.lastPart p{
+    padding-bottom: 20px;
+    color: white;
+    font-size: 15px;
+}
+
+.socIconn{
+    text-align: right;
+    bottom: 0;
+    right: 0;
+}
+
+.socIconn i{
+    margin-right: 20px;
+    font-size: 25px;
+    color: white;
+}
+/* footer part end */
